@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Theme: white surfaces, slate text, teal as the main colour and sky blue as the accent. */
+@layer components {
+  .btn { @apply inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 shadow-sm transition hover:border-teal-300 hover:text-teal-700 disabled:opacity-50; }
+  .btn-primary { @apply inline-flex items-center justify-center gap-1.5 rounded-lg bg-teal-600 px-3.5 py-1.5 text-sm font-medium text-white shadow-sm transition hover:bg-teal-700 disabled:opacity-40; }
+  .card { @apply rounded-2xl border border-slate-200 bg-white shadow-sm; }
+  .chip { @apply rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-600 transition hover:border-teal-300 hover:text-teal-700; }
+  .chip-on { @apply border-teal-500 bg-teal-50 text-teal-700; }
+  .field { @apply rounded-xl border border-slate-200 bg-white px-4 py-3 outline-none transition placeholder:text-slate-400 focus:border-teal-400 focus:ring-4 focus:ring-teal-100; }
+}
+
+/* "Thinking" dots in the progress card. */
+@keyframes blink { 0%, 80%, 100% { opacity: .2 } 40% { opacity: 1 } }
+.dots span { animation: blink 1.4s infinite both; }
+.dots span:nth-child(2) { animation-delay: .2s; }
+.dots span:nth-child(3) { animation-delay: .4s; }

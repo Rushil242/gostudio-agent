@@ -1,0 +1,4 @@
+# Server secrets (copy to .dev.vars for local dev; use `wrangler secret put` in production)
+FAL_KEY=your-fal-key-with-AGENT-preset
+SUPABASE_URL=https://YOUR-PROJECT.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=your-service-role-or-secret-key
