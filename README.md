@@ -3,7 +3,7 @@
 Describe an image in your own words. An agent built on the **fal Agent SDK** asks what
 it needs, writes a detailed prompt and makes it. Then you keep refining the result in plain words.
 
-**Live link:** https://gostudio-agent.rushil-cv26.workers.dev · **Demo video:** _add link_ · **Write-up:** [WRITEUP.md](WRITEUP.md)
+**Live link:** https://gostudio-agent.rushil-cv26.workers.dev · **Demo video:** https://youtu.be/E8t1joH9dBw · **Write-up:** [WRITEUP.md](WRITEUP.md)
 
 ## Version 1 (shipped)
 - **Sign up with email and password.** Supabase Auth emails a confirmation link, and the account works only after it's clicked. A Turnstile captcha keeps bots out. New users get 100 credits.
